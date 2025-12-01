@@ -1,6 +1,6 @@
 # Research Notes
 
-This repository contains **preliminary notes**, **rejected drafts**, and **work-in-progress ideas** related to my research in mathematics.
+This repository contains **preliminary notes**, **rejected drafts**, and **work-in-progress ideas** related to my research.
 
 - These files are **not formal publications**.  
 - They **do not** correspond to any final submitted or accepted paper.  
